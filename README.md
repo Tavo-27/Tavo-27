@@ -7,4 +7,6 @@ and dashboards to machine learning models and LLM-powered apps.
 
 **Tools:** SQL · Python (pandas, scikit-learn) · Power BI / Tableau · Git · LLM APIs · FastAPI
 
+**Open to:** Data Analyst · Business Analyst · Data Scientist · AI Engineer roles (UK)
+
 📫 [LinkedIn](www.linkedin.com/in/olushola-ojuola-804855279) · Portfolio site coming soon
