@@ -1,6 +1,6 @@
 # Hi, I'm Olushola Ojuola 👋
 
-I build data projects that answer real business questions — from SQL analysis
+I build data projects that answer real business questions - from SQL analysis
 and dashboards to machine learning models and LLM-powered apps.
 
 **Currently building:** a 5-project portfolio covering analytics, experimentation, ML and AI engineering.
