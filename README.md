@@ -9,4 +9,4 @@ and dashboards to machine learning models and LLM-powered apps.
 
 **Open to:** Data Analyst · Business Analyst · Data Scientist · AI Engineer roles (UK)
 
-📫 [LinkedIn](www.linkedin.com/in/olushola-ojuola-804855279) · Portfolio site coming soon
+📫 [LinkedIn](https://www.linkedin.com/in/olushola-ojuola-804855279/) · Portfolio site coming soon
